@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pond-fcr-guard"
+version = "0.1.0"
+description = "Offline pond batch audit for Bangladesh fish farmers: FCR, survival, break-even price, feed-rate and feed-expiry checks, EN/BN reports."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Abu Samet Ibna Haque" }]
+requires-python = ">=3.9"
+keywords = ["bangladesh", "aquaculture", "fish-farming", "fcr", "pond", "small-business"]
+
+[project.scripts]
+pond-fcr-guard = "pond_fcr_guard.cli:main"
+
+[tool.setuptools]
+packages = ["pond_fcr_guard"]
