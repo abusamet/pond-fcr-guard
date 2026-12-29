@@ -1,0 +1,3 @@
+batch_id,pond,species,stocked_on,stocked_count,initial_avg_weight_g,fingerling_cost_tk,other_cost_tk,target_avg_weight_g,expected_price_tk_per_kg,feed_stock_kg,feed_expiry_on,target_feed_rate_min_pct,target_feed_rate_max_pct
+B-101,Pond-1,Pangas (fictional example),2026-09-01,10000,20,60000,40000,800,180,1200,2027-02-01,1.5,3.0
+B-102,Pond-2,Tilapia (fictional example),2026-10-01,8000,15,40000,25000,400,160,300,2026-12-20,2.0,4.0
